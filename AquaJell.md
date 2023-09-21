@@ -14,6 +14,10 @@ Segue o link para a documentação:
 Segue o link para a visão geral do projeto:
 [link](https://docs.google.com/document/d/14mIztBobxycgtTurFoJzXGNhl1sI6bJc1RHXqY5Jh-o/edit?usp=sharing)
 
+## Protótipo do Projeto
+Segue o link para o protótipo do aplicativo:
+[link](https://www.figma.com/proto/kWviSlg8H0ASIO5b5Zixvj/AquaJell?node-id=108-358&starting-point-node-id=108%3A106&mode=design&t=bdRWC1uwQjLgFdYU-1)
+
 ## Informações de Contato
 
 Se você tiver alguma dúvida ou precisar entrar em contato com a equipe de desenvolvimento ou suporte técnico, aqui estão as informações de contato:
