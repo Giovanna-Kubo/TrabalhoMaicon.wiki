@@ -1,4 +1,3 @@
-*** INFORMAÇÕES BASE PARA ESCRITA DO ARQUIVO ***
 # Página Inicial
 
 Bem-vindo à documentação do nosso projeto. Aqui você encontrará informações essenciais sobre o projeto e como contribuir.
